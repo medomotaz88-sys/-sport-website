@@ -1,0 +1,102 @@
+body{
+margin:0;
+font-family:Arial;
+background-color:#0b0b0b;
+color:white;
+}
+
+/* navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#111;
+border-bottom:2px solid #3b82f6;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#3b82f6;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-size:16px;
+transition:0.3s;
+}
+
+.menu a:hover{
+color:3b82f6;
+}
+
+
+
+/* league section */
+
+.league{
+margin:30px auto;
+width:80%;
+border:1px solid #333;
+border-radius:8px;
+overflow:hidden;
+background:#1a1a1a;
+}
+
+
+
+/* league title */
+
+.league-title{
+display:flex;
+align-items:center;
+gap:10px;
+padding:12px;
+background:#111;
+font-weight:bold;
+border-bottom:1px solid #333;
+}
+
+.league-title img{
+width:28px;
+}
+
+
+
+/* match */
+
+.match{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:12px 15px;
+border-top:1px solid #333;
+}
+
+
+
+/* teams */
+
+.team{
+display:flex;
+align-items:center;
+gap:8px;
+}
+
+.team img{
+width:22px;
+height:22px;
+}
+
+
+
+/* score */
+
+.score{
+color:3b82f6;
+font-weight:bold;
+}

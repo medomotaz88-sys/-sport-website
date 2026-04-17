@@ -1,0 +1,859 @@
+ /*body{
+font-family:Arial;
+color:white;
+text-align:center;
+
+/* الخلفية 
+background-image: url("YYjnupRxnEAdMLYcaF0d64jrn2j4DTlG65Xf0evpplTMuyjDm5bQ7Am7s3bEiBZFciQ2wuzl4j-1D75oPew1utt4_sWbvzIKQUzWc3XBSRCkDgRbbQ9eANtvPnzrJiyqEWis5cnfxa8TflxJjuYgqBOtIOBT5Bb0_W0sG-sF0nBMUlT5YCe2JwD-2fSRxfA_.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+} 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ body{
+font-family:Arial;
+background:linear-gradient(135deg,#0f0f0f,#1a1a1a,#0f0f0f);
+color:white;
+text-align:center;
+}
+
+body{
+font-family:Arial;
+color:white;
+text-align:center;
+
+/* خلفية احترافية 
+body{
+font-family:Arial;
+color:white;
+text-align:center;
+
+/* خلفية احترافية 
+background: linear-gradient(135deg, #0b0f14, #111827, #0b0f14);
+background-attachment: fixed;
+}
+.matches,
+.table-box{
+background: rgba(255,255,255,0.05);
+backdrop-filter: blur(8px);
+border: 1px solid rgba(255,255,255,0.1);
+border-radius: 12px;
+padding: 20px;
+}
+
+.match{
+background: rgba(0,0,0,0.4);
+border-radius: 10px;
+padding: 12px;
+transition: 0.3s;
+}
+
+.match:hover{
+transform: scale(1.02);
+background: rgba(0,255,156,0.1);}
+
+.row{
+display:flex;
+justify-content:space-between;
+padding:10px;
+border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+.row.header{
+font-weight:bold;
+color:#e5e7eb;
+}
+
+/* navbar 
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#111;
+border-bottom:2px solid#e5e7eb;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#e5e7eb;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-size:16px;
+transition:0.3s;
+}
+
+.menu a:hover{
+color:#e5e7eb;
+}
+
+
+
+/* matches
+
+.today-matches{
+width:80%;
+margin:auto;
+margin-top:40px;
+}
+
+.match{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#222;
+padding:15px;
+margin:10px auto;
+max-width:500px;
+border-radius:10px;
+}
+
+
+
+/* teams 
+
+.team{
+display:flex;
+align-items:center;
+gap:8px;
+}
+
+.team img{
+width:22px;
+height:22px;
+}
+
+
+
+/* score
+
+.score{
+color:#e5e7eb;
+font-weight:bold;
+}
+
+
+
+/* results 
+
+.results{
+width:60%;
+margin:50px auto;
+}
+
+
+
+/* options
+
+.options{
+display:flex;
+justify-content:center;
+margin-bottom:30px;
+}
+
+.option{
+background:#1a1a1a;
+border:2px solid#e5e7eb;
+color:white;
+padding:10px 25px;
+margin:0 10px;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.option:hover{
+background:#00ff9c;
+color:#111;
+}
+
+.option.active{
+background:#00ff9c;
+color:#111;
+}
+
+
+
+/* matches switch 
+
+.matches{
+display:none;
+}
+
+.matches.active{
+display:block;
+}
+
+
+
+/* more button 
+
+.more-btn{
+display:block;
+width:150px;
+text-align:center;
+margin:30px auto;
+padding:10px;
+background:#00ff9c;
+color:#111;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+.matches{
+display:none;
+}
+
+.matches.active{
+display:block;
+}
+
+
+*/
+
+body{
+    padding-bottom: 60px;
+}
+body{
+font-family:Arial;
+color:#e5e7eb;
+text-align:center;
+
+/* خلفية احترافية أهدى */
+background: linear-gradient(135deg, #0a0f1a, #0f172a, #0a0f1a);
+background-attachment: fixed;
+}
+
+/* ===== CARDS (زي ما هي بدون تغيير شكلها) ===== */
+
+.matches,
+.table-box{
+background: rgba(255,255,255,0.04);
+backdrop-filter: blur(10px);
+border: 1px solid rgba(255,255,255,0.08);
+border-radius: 12px;
+padding: 20px;
+}
+
+/* match cards */
+.matches{
+background:#0f172a;
+border:1px solid rgba(59,130,246,0.25);
+border-radius:10px;
+padding:15px;
+width:60%;
+margin:auto;
+}
+
+.match{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#111827;
+padding:12px;
+margin:10px auto;
+border-radius:8px;
+transition:0.3s;
+border:1px solid rgba(255,255,255,0.05);
+}
+
+.match:hover{
+transform:scale(1.01);
+border-color:#3b82f6;
+}
+/* rows (table) */
+.row{
+display:flex;
+justify-content:space-between;
+padding:10px;
+border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.row.header{
+font-weight:bold;
+color:#93c5fd;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background: rgba(10,15,26,0.7);
+backdrop-filter: blur(10px);
+border-bottom:1px solid rgba(59,130,246,0.4);
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#60a5fa;
+}
+
+.menu a{
+color:#e5e7eb;
+text-decoration:none;
+margin-left:25px;
+font-size:16px;
+transition:0.3s;
+}
+
+.menu a:hover{
+color:#60a5fa;
+}
+
+/* ===== OPTIONS (buttons) ===== */
+
+.options{
+display:flex;
+justify-content:center;
+margin-bottom:30px;
+}
+
+.option{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+color:#e5e7eb;
+padding:10px 25px;
+margin:0 10px;
+font-size:16px;
+border-radius:8px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.option:hover{
+background:rgba(59,130,246,0.15);
+border-color:#60a5fa;
+}
+
+.option.active{
+background:#3b82f6;
+color:white;
+border-color:#3b82f6;
+}
+
+/* ===== SCORE ===== */
+
+.score{
+color:#93c5fd;
+font-weight:bold;
+}
+
+/* ===== MORE BUTTON ===== */
+
+.more-btn{
+display:block;
+width:150px;
+text-align:center;
+margin:30px auto;
+padding:10px;
+background:#3b82f6;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.more-btn:hover{
+background:#2563eb;
+}
+
+/* ===== DISPLAY ===== */
+
+.matches{
+display:none;
+}
+
+.matches.active{
+display:block;
+}
+
+
+
+
+
+
+
+
+
+
+.news-section{
+width:80%;
+margin:40px auto;
+text-align:center;
+}
+
+.news-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+}
+
+/* الكارت */
+.news-card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:12px;
+overflow:hidden;
+transition:0.3s;
+}
+
+/* الصورة */
+.news-card img{
+width:100%;
+height:180px;
+object-fit:cover;
+transition:0.4s;
+}
+
+/* النص */
+.news-text{
+padding:12px;
+font-size:14px;
+color:#e5e7eb;
+}
+
+/* hover */
+.news-card:hover{
+transform:translateY(-5px);
+background:rgba(59,130,246,0.08);
+}
+
+.news-card:hover img{
+transform:scale(1.1);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.league-tabs{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+justify-content:center;
+margin:30px 0;
+}
+
+.tab{
+background:#222;
+padding:10px 15px;
+border-radius:8px;
+cursor:pointer;
+color:white;
+transition:0.3s;
+}
+
+.tab:hover{
+background:#3b82f6;
+}
+
+.tab.active{
+background:3b82f6;
+}
+
+.table-box{
+display:none;
+width:70%;
+margin:20px auto;
+}
+
+.table-box.active{
+display:block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.league-tabs{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+justify-content:center;
+margin:30px 0;
+}
+
+.tab{
+background:#222;
+padding:10px 15px;
+border-radius:8px;
+cursor:pointer;
+color:white;
+transition:0.3s;
+}
+
+.tab:hover{
+background:#3b82f6;
+}
+
+.tab.active{
+background:#3b82f6;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.league-tabs{
+display:flex;
+gap:10px;
+justify-content:center;
+margin:20px;
+}
+
+.tab{
+padding:10px 15px;
+background:#222;
+color:white;
+cursor:pointer;
+border-radius:8px;
+}
+
+.tab.active{
+background:#3b82f6;
+}
+
+.table-box{
+display:none;
+text-align:center;
+}
+
+.table-box.active{
+display:block;
+}
+
+table{
+margin:auto;
+width:70%;
+border-collapse:collapse;
+background:#1a1a1a;
+border-radius:10px;
+overflow:hidden;
+}
+
+th{
+background:#3b82f6;
+padding:10px;
+}
+
+td{
+padding:10px;
+border-bottom:1px solid #333;
+}
+
+.team{
+display:flex;
+align-items:center;
+gap:8px;
+justify-content:center;
+}
+
+.team img{
+width:20px;
+height:20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.leagues{
+display:flex;
+flex-direction:column;
+gap:10px;
+width:60%;
+margin:auto;
+}
+
+.league-tab{
+background:#1a1a1a;
+padding:12px;
+border-radius:8px;
+cursor:pointer;
+text-align:center;
+}
+
+.league-tab.active{
+background:#3b82f6;
+}
+
+.table-box{
+display:none;
+width:70%;
+margin:20px auto;
+}
+
+.table-box.active{
+display:block;
+}
+
+.row{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#1a1a1a;
+padding:10px;
+margin:6px 0;
+border-radius:8px;
+}
+
+.header{
+background:3b82f6;
+font-weight:bold;
+}
+
+.team{
+display:flex;
+align-items:center;
+gap:8px;
+}
+
+.team img{
+width:20px;
+height:20px;
+}
+
+
+
+.page-container{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+html, body{
+    height: 100%;
+    margin: 0;
+}
+
+.page-container{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.content{
+    flex: 1; /* 👈 ده السر */
+}
+
+html, body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+/* الصفحة */
+.page-container{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* المحتوى */
+.content{
+    flex: 1;
+}
+
+
+html, body{
+    margin: 0;
+    padding: 0;
+}
+
+/* الصفحة كاملة */
+.page-container{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* المحتوى */
+.content{
+    flex: 1;
+    margin: 0;
+    padding: 0;
+}
+
+/* الفوتر */
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px 5%;
+    background: #000;
+    color: white;
+
+    border-top: 2px solid #0066ff;
+
+    font-family: Arial;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+/* اسمك */
+.footer-left span{
+    color: #0066ff;
+    font-weight: bold;
+}
+
+/* الأيقونات */
+.footer-right{
+    display: flex;
+    gap: 12px;
+}
+
+.footer-right a{
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid #0066ff;
+    border-radius: 50%;
+
+    color: white;
+    font-size: 18px;
+
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-right a:hover{
+    background: #0066ff;
+    color: #000;
+    transform: translateY(-3px);
+}
+
+/* موبايل */
+@media (max-width: 600px){
+    .footer{
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
